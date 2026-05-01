@@ -1,24 +1,24 @@
-# 😊 Face & Smile Detection using OpenCV
+# Face_Smile_Detection
 
-## 📌 Overview
+## Overview
 
 This project detects faces and smiles in real-time using a webcam and OpenCV Haar Cascade classifiers.
 
-## 🚀 Features
+## Features
 
 * Face detection
 * Smile detection
 * Displays:
 
   * "Face Detected" / "No Face Detected"
-  * "Smiling 😊" / "Not Smiling 😐"
+  * "Smiling :) " / "Not Smiling :( "
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Python
 * OpenCV
 
-## ▶️ How to Run
+## How to Run
 
 1. Install dependencies:
 
@@ -32,16 +32,16 @@ pip install -r requirements.txt
 python face_detection.py
 ```
 
-## 🎯 Output
+## Output
 
 * Webcam opens
 * Detects face and smile in real-time
 
-## 📌 Notes
+## Notes
 
 * Press 'a' to exit
 * Works best in good lighting
 
-## 👨‍💻 Author
+## Author
 
 Tanay Dhyani
